@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semral Çerez - Hər Zaman Təzə vərə Doğal</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fcf8f2;
+            color: #333;
+        }
+        header {
+            background-color: #5c3a21;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+        header p {
+            margin: 5px 0 0 0;
+            font-style: italic;
+            color: #f3e5ab;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1596547609652-9cf5d8d76921?auto=format&fit=crop&w=1200&q=80') center/cover;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            flex-direction: column;
+        }
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .section-title {
+            text-align: center;
+            color: #5c3a21;
+            margin-bottom: 30px;
+            font-size: 1.8rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 4px solid #5c3a21;
+        }
+        .card h3 {
+            color: #5c3a21;
+            margin-top: 10px;
+        }
+        .card p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+        .btn-whatsapp:hover {
+            background-color: #128C7E;
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #5c3a21;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SEMRAL ÇƏRƏZ</h1>
+        <p>Qoz-fındıqdan semiçkaya, kərə yağlarından quru meyvələrə hər şey!</p>
+    </header>
+
+    <div class="hero">
+        <h2>Ağlınıza Gələn Hər Növ Çərəz Burada!</h2>
+        <p>Tam təbii, keyfiyyətli və dadlı məhsullar</p>
+    </div>
+
+    <div class="container">
+        <h2 class="section-title">Məhsul Kateqoriyalarımız</h2>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>Alaşan Qoz & Fındıq</h3>
+                <p>Ən yüksək keyfiyyətli qoz, fındıq, badam, püstə və keşyu növləri.</p>
+            </div>
+            <div class="card">
+                <h3>Xalis Kərə Yağları</h3>
+                <p>Yeməklərinizə və süfrələrinizə dad qatacaq təbii nehrə və kərə yağları.</p>
+            </div>
+            <div class="card">
+                <h3>Semiçka & Tumlar</h3>
+                <p>Hər anınıza ləzzət qatacaq təzə qovrulmuş ağ və qara tumlar.</p>
+            </div>
+            <div class="card">
+                <h3>Meyvə Quruları</h3>
+                <p>Təbii üsullarla qurudulmuş kişmiş, qaysı, xurma və digər ləzzətlər.</p>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <h3>Sifariş və ya Qiymət Öyrənmək Üçün Bizə Yazın</h3>
+            <!-- Sifariş üçün birbaşa WhatsApp linki (Nömrənizi qeyd edə bilərsiniz) -->
+            <a href="https://wa.me/994XXXXXXXXX?text=Salam,%20çərəz%20sifarişi%20etmək%20istəyirəm" class="btn-whatsapp" target="_blank">
+                📳 WhatsApp ilə Sifariş Et
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Semral Çərəz. Bütün hüquqlar qorunur.</p>
+    </footer>
+
+</body>
+</html>
+<div class="grid">
+    <!-- 1. Məhsul: Qoz -->
+    <div class="card">
+        <img src="qoz.jpg" alt="Alaşan Qoz" style="width:100%; border-radius:8px;">
+        <h3>Alaşan Qoz (Kloqramla)</h3>
+        <p style="font-weight: bold; color: #5c3a21; font-size: 1.2rem;">16.50 AZN</p>
+        <a href="https://wa.me/994XXXXXXXXX?text=Salam%20Semral%20Çərəz.%201%20kq%20Alaşan%20Qoz%20sifariş%20etmək%20istəyirəm." class="btn-whatsapp" target="_blank">
+            🟢 WhatsApp ilə Sifariş Et
+        </a>
+    </div>
+
+    <!-- 2. Məhsul: Kərə Yağı -->
+    <div class="card">
+        <img src="yag.jpg" alt="Xalis Kərə Yağı" style="width:100%; border-radius:8px;">
+        <h3>Xalis Nehrə Yağı</h3>
+        <p style="font-weight: bold; color: #5c3a21; font-size: 1.2rem;">18.00 AZN</p>
+        <a href="https://wa.me/994XXXXXXXXX?text=Salam%20Semral%20Çərəz.%20Kərə%20yağı%20sifarişi%20vermək%20istəyirəm." class="btn-whatsapp" target="_blank">
+            🟢 WhatsApp ilə Sifariş Et
+        </a>
+    </div>
+
+    <!-- 3. Məhsul: Ağ Tum -->
+    <div class="card">
+        <img src="tum.jpg" alt="Ağ Tum" style="width:100%; border-radius:8px;">
+        <h3>Təzə Qovrulmuş Ağ Tum</h3>
+        <p style="font-weight: bold; color: #5c3a21; font-size: 1.2rem;">6.00 AZN</p>
+        <a href="https://wa.me/994XXXXXXXXX?text=Salam%20Semral%20Çərəz.%20Təzə%20qovrulmuş%20tum%20sifariş%20etmək%20istəyirəm." class="btn-whatsapp" target="_blank">
+            🟢 WhatsApp ilə Sifariş Et
+        </a>
+    </div>
+</div>
